@@ -9,13 +9,6 @@ The dashboard helps businesses and analysts make **data-driven decisions** by vi
 
 ## 📁 Project Structure
 
-POWERBI PROJECT 01
-│
-├── Dashboard.png
-├── Mobile Sales Data.xlsx
-└── PowerBI Project 01 - Mobile Sales Dashboard.pbix
-
-
 - **Dashboard.png** – Preview image of the dashboard  
 - **Mobile Sales Data.xlsx** – Dataset used for analysis  
 - **PowerBI Project 01 - Mobile Sales Dashboard.pbix** – Power BI dashboard file  
@@ -77,4 +70,4 @@ POWERBI PROJECT 01
 ## 👨‍💻 Author
 **Piyush Vinde**  
 B.Tech Computer Engineering  
-Aspiring Data Analyst
+Aspiring Data Analyst and DevOps Engineer
